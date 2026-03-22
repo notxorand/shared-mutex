@@ -1,0 +1,21 @@
+{
+  "name": "mutex-consumer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Simple TypeScript WebSocket client for shared mutex Durable Object",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "tsx src/example.ts",
+    "dev": "tsx watch src/example.ts"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/ws": "^8.5.14",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
